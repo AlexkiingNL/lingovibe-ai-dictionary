@@ -1,0 +1,7 @@
+{
+  "name": "LingoVibe AI Dictionary",
+  "description": "A fun, energetic, mobile-first AI dictionary that helps you learn languages through natural conversation, visuals, and stories.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
